@@ -12,10 +12,13 @@
 ## Subcortical
 
 
-
 # Custom atlases
 
 ## Path atlas
+
+## Lausanne
+
+## brainCOLOR
 
 
 # Atlas pipelines
